@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout 
+xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:layout_width="fill_parent"
+android:layout_height="fill_parent"
+android:background="#007777"
+android:padding="25px" 
+android:layout_gravity="center_horizontal">
+    
+  <LinearLayout
+  android:orientation="horizontal" 
+  android:layout_width="wrap_content" android:id="@+id/row1" android:layout_height="80sp">
+   
+    <LinearLayout android:orientation="vertical" android:layout_height="fill_parent" android:id="@+id/row1col1" android:layout_width="125sp" android:layout_marginRight="5sp">
+      
+      <TextView android:id="@+id/title1" android:gravity="left" 
+       android:layout_gravity="left" android:inputType="none|number" 
+       android:text="Vehicle" android:layout_width="115sp" android:includeFontPadding="false" android:textColor="#ffffccff" android:textSize="30sp" android:layout_height="40sp"/>
+      <EditText android:lines="1" android:maxLines="1" android:layout_height="40sp" android:maxWidth="105sp" android:hint="Nickname" android:layout_width="fill_parent" android:gravity="left" android:layout_marginTop="2sp" android:inputType="text" android:id="@+id/inputname" android:textSize="22sp"/>
+    </LinearLayout>
+ 
+    <LinearLayout android:orientation="vertical" 
+    android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/row1col2" android:layout_marginRight="5sp">
+   
+    
+      <TextView android:id="@+id/inp_clr" android:background="@drawable/slash" 
+       android:textColor="#000000" 
+       android:paddingLeft="10sp" 
+       android:paddingRight="10sp" android:layout_width="65sp" 
+       android:layout_height="35sp" android:textSize="20sp" android:gravity="top" 
+       android:paddingTop="5sp" android:paddingBottom="5sp" android:text="NEW" android:layout_gravity="top"/>
+      <TextView android:id="@+id/inp_del" android:background="@drawable/slash" 
+       android:textColor="#000000" 
+       android:paddingLeft="10sp" 
+       android:paddingRight="10sp" android:layout_width="65sp" 
+       android:layout_height="35sp" android:textSize="20sp" android:paddingTop="5sp" android:paddingBottom="5sp" android:text="DEL" 
+       android:gravity="center" android:visibility="gone"/>
+ 
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" 
+    android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/row1col3">
+    
+      <TextView  android:id="@+id/VEH_save" android:gravity="center" android:textColor="#000000" 
+       android:background="@drawable/slash" android:visibility="visible" 
+       android:layout_width="fill_parent" android:minWidth="65sp" 
+       android:maxWidth="115sp" android:paddingLeft="10sp" android:paddingRight="10sp" 
+       android:textSize="20sp" android:paddingTop="5sp" android:paddingBottom="5sp" 
+       android:layout_height="35sp" android:text="SAVE"/>
+      <TextView android:id="@+id/VEH_cancel" android:gravity="center" 
+       android:textColor="#000000" android:background="@drawable/slash" 
+       android:textSize="20sp" android:paddingTop="5sp" 
+       android:paddingBottom="5sp" android:layout_height="35sp" android:text="EXIT" android:layout_width="70sp" android:paddingLeft="10sp"/>
+
+    </LinearLayout>
+
+  </LinearLayout>
+
+    <TextView android:id="@+id/TextView06" android:layout_width="wrap_content" android:layout_height="5px"/>
+     <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/row2">
+                   <LinearLayout android:id="@+id/LinearLayout07" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:id="@+id/TextView05" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Year" 
+                     android:layout_gravity="bottom|center_horizontal" android:height="16sp" android:visibility="gone"/>
+                     <EditText android:id="@+id/inputyear" android:layout_height="40sp" android:textSize="22sp" android:maxWidth="105sp" android:hint="Year" android:gravity="center" android:layout_width="wrap_content" android:lines="1" android:maxLines="1" android:digits="0123456789" android:inputType="text|numberDecimal"/>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/LinearLayout05" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                     <LinearLayout android:id="@+id/LinearLayout06" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+
+                      <TextView android:id="@+id/TextView04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Make" 
+                       android:layout_gravity="center_horizontal" android:height="16sp" android:visibility="gone"></TextView>
+
+                       <AutoCompleteTextView android:layout_width="wrap_content" android:id="@+id/inputmakeAC" android:completionThreshold="1" android:dropDownWidth="fill_parent" 
+                        android:fitsSystemWindows="true" android:hapticFeedbackEnabled="false" android:lines="1" android:layout_height="40sp" 
+                        android:textSize="22sp" android:dropDownVerticalOffset="2sp" android:dropDownHeight="120sp" android:dropDownHorizontalOffset="54sp" android:minWidth="95sp" 
+                        android:maxWidth="125sp" android:gravity="center" android:hint="Make"></AutoCompleteTextView>
+                      </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/LinearLayout04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                     <TextView android:id="@+id/TextView02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Model" 
+                      android:layout_gravity="center_horizontal" android:height="16sp" android:visibility="gone"></TextView>
+                      <EditText android:layout_width="wrap_content" android:id="@+id/inputmodel" android:lines="1" android:textSize="22sp" android:layout_height="40sp" android:maxWidth="135sp" android:minWidth="100sp" android:gravity="center" android:hint="Model"></EditText>
+
+                   </LinearLayout>
+
+
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_height="wrap_content" android:id="@+id/row3" android:layout_width="wrap_content">
+     <LinearLayout android:id="@+id/LinearLayout11" android:layout_height="wrap_content" android:orientation="vertical" android:layout_width="fill_parent">
+      <TextView android:id="@+id/description_header2" android:layout_height="wrap_content" android:text="Color" android:paddingLeft="5sp" android:height="19sp" 
+       android:layout_width="fill_parent" android:gravity="center" android:visibility="gone"/>
+      <AutoCompleteTextView android:completionThreshold="1" android:completionHint="type, or select" 
+       android:nextFocusDown="@+id/inputplate" android:nextFocusUp="@+id/inputyear" android:id="@+id/inputcolorAC" 
+       android:layout_height="40sp" android:dropDownVerticalOffset="16sp" android:dropDownHorizontalOffset="10sp" 
+       android:layout_width="wrap_content" android:dropDownWidth="225sp" android:minWidth="75sp" android:maxWidth="115sp" android:hint="Color" android:gravity="center" android:textSize="20sp"/>
+    </LinearLayout>
+    
+    <LinearLayout android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/LinearLayout_VEHPLATE" 
+     android:visibility="visible" android:layout_width="fill_parent">
+             <TextView android:id="@+id/TextView07" android:layout_height="wrap_content" android:paddingLeft="5sp" android:layout_gravity="left" 
+              android:height="19sp" android:layout_width="fill_parent" android:gravity="center" android:text="Plate Number" android:visibility="gone"></TextView>
+              <EditText android:id="@+id/inputplate" android:maxLines="1" android:lines="1" android:layout_height="40sp" 
+               android:maxWidth="180sp" android:layout_width="wrap_content" android:minWidth="145sp" android:hint="Plate Number" android:textSize="18sp"/>
+    
+     </LinearLayout><TextView android:padding="2px" android:layout_marginLeft="0px" android:gravity="center" android:textColor="#000000" android:background="@drawable/slash" android:visibility="visible" android:layout_gravity="center_vertical|center_horizontal" android:layout_height="fill_parent" android:id="@+id/inputveh_next" android:layout_width="50sp" android:text="NEXT" android:textSize="16sp"/>
+     
+</LinearLayout>
+
+
+    
+<LinearLayout 
+    android:id="@+id/row4" android:layout_width="fill_parent" android:gravity="left" android:layout_height="40sp"><LinearLayout android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/LLodmeter" android:layout_width="wrap_content">
+         <TextView android:id="@+id/TextView01" android:layout_height="wrap_content" android:paddingLeft="5sp" android:text="Odometer" android:height="19sp" android:gravity="center" android:layout_width="fill_parent" android:visibility="gone"></TextView>
+          
+    <EditText android:id="@+id/inputodometer" android:inputType="text|numberDecimal" android:minWidth="90px" android:maxWidth="115px" android:hint="Odometer" android:gravity="center" android:paddingLeft="2sp" android:paddingRight="2sp" android:textSize="20sp" android:layout_width="100dp" android:layout_height="40sp" android:digits="0123456789"></EditText>
+    </LinearLayout><LinearLayout android:layout_width="wrap_content" android:orientation="vertical" android:id="@+id/LinearLayout_VEHUNITS" android:visibility="visible" android:layout_height="65sp">
+    <TextView android:id="@+id/TextView09" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Units US" android:textSize="12sp" android:paddingLeft="2sp" android:paddingRight="2sp" android:height="15sp" android:layout_marginBottom="5sp" android:visibility="gone"></TextView>
+     <TextView android:id="@+id/VEH_units" 
+       android:paddingTop ="5sp" 
+       android:textColor="#000000" android:text="miles"
+       android:layout_width="65sp" 
+       android:textSize="20sp" android:paddingRight="5sp" android:paddingLeft="5sp" android:layout_height="35sp" android:gravity="center" android:background="@drawable/slash"/>
+  </LinearLayout><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/LinearLayout_VEHCYLINDERS">
+   <TextView android:id="@+id/TextView10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:gravity="center_horizontal" android:text="   CYL" android:visibility="gone"></TextView>
+    <EditText android:layout_gravity="center_vertical|center_horizontal" android:id="@+id/inputcylinders" android:visibility="visible" android:inputType="text|number" android:hint="cyl" android:layout_height="40sp" android:layout_width="50sp"/>
+    
+
+  </LinearLayout><TextView android:padding="2px" android:gravity="center" android:textColor="#000000" android:background="@drawable/slash" android:visibility="visible" android:id="@+id/inputveh_prev" android:layout_gravity="center_vertical|center_horizontal" android:layout_width="50sp" android:layout_height="40sp" android:layout_marginLeft="5sp" android:text="BACK" android:textSize="16sp"/>
+   
+  
+  
+   
+
+</LinearLayout>
+
+     
+<LinearLayout android:layout_width="wrap_content" 
+android:gravity="center_horizontal" android:layout_height="wrap_content" android:id="@+id/row5" android:visibility="gone">
+
+
+   
+
+<EditText android:id="@+id/inputowner" android:inputType="text" android:paddingRight="3px" android:layout_gravity="bottom|right" 
+android:soundEffectsEnabled="false" android:hint="owner" android:textSize="12sp" android:layout_width="80px" android:visibility="visible" android:layout_height="35sp"/>
+
+
+
+
+ <EditText android:layout_width="wrap_content" android:id="@+id/datetime" android:hint="2010-01-01 12:01" android:layout_marginLeft="2sp" android:textSize="15sp" android:layout_height="35sp"/><TextView android:id="@+id/description_header1" android:layout_height="wrap_content" android:textColor="#ffffffff" android:layout_gravity="right" android:textSize="12sp" android:width="15sp" android:text="ID" android:gravity="left|center_vertical" android:layout_width="14sp" /><TextView android:layout_height="35px" android:textColor="#ffffffff" android:id="@+id/vehicle_dispID" android:textSize="22sp" android:paddingLeft="3px" android:paddingBottom="2px" android:text="88" android:layout_width="35sp" /></LinearLayout>
+
+</LinearLayout>

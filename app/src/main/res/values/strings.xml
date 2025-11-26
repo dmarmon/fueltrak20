@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fueltrak20</string>
+    <string name="About_text">FuelTrak is an application for tracking the MPG of your vehicle by calculating the gallons purchased and the number of miles driven. Multiple vehicles are supported. This Android application was created by: Jim Donovan and Doug Marmon in 2010-2015</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+<LinearLayout android:id="@+id/LinearLayout01" android:layout_height="fill_parent" 
+	android:layout_width="fill_parent"></LinearLayout>
+<TextView android:id="@+id/TextView01" android:layout_width="wrap_content" android:layout_height="wrap_content" 
+	android:text="Enter your share code:" android:layout_gravity="center"></TextView>
+<TextView android:id="@+id/phoneid" android:layout_width="wrap_content" android:layout_height="wrap_content" 
+	android:text="phoneID=" android:layout_gravity="center"></TextView>
+<EditText android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" 
+	android:hint="Share Code" android:id="@+id/InputShare"></EditText>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" 
+	android:id="@+id/results"></TextView>
+<Button android:layout_height="wrap_content" android:text="UPLOAD" 
+	android:layout_gravity="center" android:layout_width="150sp" android:id="@+id/ButtonUP" android:textSize="20sp" 
+	android:layout_marginTop="10sp"></Button>
+<Button android:layout_height="wrap_content" android:text="DNLOAD" 
+	android:layout_gravity="center" android:layout_width="150sp" android:id="@+id/ButtonDN" android:textSize="20sp" 
+	android:layout_marginTop="10sp"></Button>
+
+<Button android:layout_height="wrap_content" android:layout_gravity="center" android:layout_width="150sp" 
+	android:id="@+id/ButtonSYNC" android:textSize="20sp" android:layout_marginBottom="15sp" android:text="EXIT" 
+	android:layout_marginTop="10sp"></Button>
+
+
+</LinearLayout>
